@@ -71,8 +71,8 @@ The dashboard helps understand spending behavior through interactive visualizati
 **1.Financial Performance Analysis**
 ![Financial Overview](Images/Financial-overview.png)
 
-**2.Expanse And Cash Flow Analysis**
-![Expense Analysis](images/Expense-analysis.png)
+**2.Expense And Cash Flow Analysis**
+![Expense Analysis](Images/Expense-analysis.png)
 
  **👨‍💻 Author**
 
